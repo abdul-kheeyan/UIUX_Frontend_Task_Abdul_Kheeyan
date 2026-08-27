@@ -103,12 +103,10 @@ Tested at desktop (1440px), laptop, tablet and mobile (390px) widths:
 
 ## Figma link
 
-_Add your Figma design + prototype link here before submitting:_
 `[https://www.figma.com/make/pKUevQn43XFn2T31HXk3yH/Create-User-Interface?p=f&t=p8PHVHBlCrd4sHqA-0]`
 
 ## Live demo link
 
-_Add a live deployment link here if you host this (e.g. GitHub Pages, Netlify, Vercel) — optional:_
 `[https://tutu-swirl-28205876.figma.site/]`
 
 ## Design notes
