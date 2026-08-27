@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Log in — DroneTV</title>
+<meta name="description" content="Log in to your DroneTV account to track courses, saved products and certificates.">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<div class="grid-field" aria-hidden="true"></div>
+
+<header class="site-header">
+  <div class="wrap">
+    <a href="index.html" class="brand">
+      <span class="brand-mark"><svg viewBox="0 0 24 24" fill="none"><circle cx="5" cy="5" r="2.4" stroke="#0B1220" stroke-width="1.6"/><circle cx="19" cy="5" r="2.4" stroke="#0B1220" stroke-width="1.6"/><circle cx="5" cy="19" r="2.4" stroke="#0B1220" stroke-width="1.6"/><circle cx="19" cy="19" r="2.4" stroke="#0B1220" stroke-width="1.6"/><rect x="9.6" y="9.6" width="4.8" height="4.8" rx="1.2" fill="#0B1220"/></svg></span>
+      DRONETV
+    </a>
+    <nav class="main-nav" aria-label="Primary">
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="courses.html">Courses</a>
+      <a href="login.html">Login</a>
+    </nav>
+    <div class="header-actions">
+      <a href="index.html" class="btn btn-ghost btn-sm">Back to site</a>
+    </div>
+    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+  </div>
+  <div class="mobile-nav">
+    <a href="index.html">Home</a>
+    <a href="services.html">Services</a>
+    <a href="courses.html">Courses</a>
+    <a href="login.html">Login</a>
+  </div>
+</header>
+
+<main>
+  <div class="auth-shell">
+
+    <div class="auth-side">
+      <div>
+        <p class="eyebrow">DRONETV / SIGN IN</p>
+        <h2>Pick up right where your last flight left off.</h2>
+      </div>
+
+      <div class="hud" style="margin-top:32px;">
+        <div class="hud-top">
+          <span>SESSION PREVIEW</span>
+          <span style="display:flex;align-items:center;gap:6px;"><span class="hud-dot"></span>READY</span>
+        </div>
+        <div class="hud-readouts">
+          <div class="hud-readout"><div class="k">COURSES</div><div class="v accent">3 ACTIVE</div></div>
+          <div class="hud-readout"><div class="k">SAVED</div><div class="v teal">12 ITEMS</div></div>
+          <div class="hud-readout"><div class="k">CERTS</div><div class="v">2 EARNED</div></div>
+        </div>
+      </div>
+
+      <p style="color:var(--text-faint); font-size:13px; font-family:var(--font-mono); margin-top:32px;">18.5204° N, 73.8567° E — PUNE, INDIA</p>
+    </div>
+
+    <div class="auth-form-wrap">
+      <div class="auth-form">
+        <h1>Welcome back</h1>
+        <p>Log in to track your courses, saved listings and certificates.</p>
+
+        <div class="form-alert"><span>✓</span><span>Signed in — redirecting to your dashboard…</span></div>
+
+        <form id="login-form" novalidate>
+          <div class="field">
+            <label for="email">Email address</label>
+            <input type="email" id="email" name="email" placeholder="you@company.com" autocomplete="email" required>
+            <div class="field-error">Enter a valid email address.</div>
+          </div>
+          <div class="field">
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password" placeholder="••••••••" autocomplete="current-password" required>
+            <div class="field-error">Password must be at least 6 characters.</div>
+          </div>
+          <div class="field-row">
+            <label class="checkbox-row"><input type="checkbox" name="remember"> Remember me</label>
+            <a href="#" class="forgot-link">Forgot password?</a>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block">Log in</button>
+        </form>
+
+        <div class="divider">OR CONTINUE WITH</div>
+        <button type="button" class="btn btn-ghost btn-block">Continue with Google</button>
+
+        <p class="switch-auth">New to DroneTV? <a href="#">Create an account</a></p>
+      </div>
+    </div>
+
+  </div>
+</main>
+
+<script src="js/main.js"></script>
+</body>
+</html>

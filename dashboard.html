@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dashboard — DroneTV</title>
+<meta name="description" content="Your DroneTV dashboard — track courses, saved products and certificates.">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<div class="grid-field" aria-hidden="true"></div>
+
+<header class="site-header">
+  <div class="wrap">
+    <a href="index.html" class="brand">
+      <span class="brand-mark"><svg viewBox="0 0 24 24" fill="none"><circle cx="5" cy="5" r="2.4" stroke="#0B1220" stroke-width="1.6"/><circle cx="19" cy="5" r="2.4" stroke="#0B1220" stroke-width="1.6"/><circle cx="5" cy="19" r="2.4" stroke="#0B1220" stroke-width="1.6"/><circle cx="19" cy="19" r="2.4" stroke="#0B1220" stroke-width="1.6"/><rect x="9.6" y="9.6" width="4.8" height="4.8" rx="1.2" fill="#0B1220"/></svg></span>
+      DRONETV
+    </a>
+    <nav class="main-nav" aria-label="Primary">
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="courses.html">Courses</a>
+    </nav>
+    <div class="header-actions">
+      <div class="user-chip">
+        <span class="user-avatar">AR</span>
+        <span><span class="uname" style="display:block;">Aarav Rao</span><span class="urole">Pro Member</span></span>
+      </div>
+    </div>
+    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+  </div>
+  <div class="mobile-nav">
+    <a href="index.html">Home</a>
+    <a href="services.html">Services</a>
+    <a href="courses.html">Courses</a>
+    <a href="login.html">Log out</a>
+  </div>
+</header>
+
+<main>
+  <div class="dash-shell">
+
+    <aside class="dash-sidebar">
+      <span class="sidebar-label">Menu</span>
+      <a href="#" class="is-active" data-dash-target="overview" data-dash-label="Overview">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+        <span class="label-text">Overview</span>
+      </a>
+      <a href="#" data-dash-target="courses" data-dash-label="My Courses">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l9 4.5-9 4.5-9-4.5L12 3z"/><path d="M3 12.5l9 4.5 9-4.5"/></svg>
+        <span class="label-text">My Courses</span>
+      </a>
+      <a href="#" data-dash-target="saved" data-dash-label="Saved Products">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 3h12v18l-6-4-6 4V3z"/></svg>
+        <span class="label-text">Saved Products</span>
+      </a>
+      <a href="#" data-dash-target="certificates" data-dash-label="Certificates">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="9" r="5"/><path d="M8.2 13.5L7 21l5-2.5 5 2.5-1.2-7.5"/></svg>
+        <span class="label-text">Certificates</span>
+      </a>
+      <span class="sidebar-label">Account</span>
+      <a href="#" data-dash-target="settings" data-dash-label="Settings">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 00.3 1.9l.1.1a2 2 0 11-2.9 2.9l-.1-.1a1.7 1.7 0 00-1.9-.3 1.7 1.7 0 00-1 1.6V21a2 2 0 11-4 0v-.1a1.7 1.7 0 00-1-1.6 1.7 1.7 0 00-1.9.3l-.1.1a2 2 0 11-2.9-2.9l.1-.1a1.7 1.7 0 00.3-1.9 1.7 1.7 0 00-1.6-1H3a2 2 0 110-4h.1a1.7 1.7 0 001.6-1 1.7 1.7 0 00-.3-1.9l-.1-.1a2 2 0 112.9-2.9l.1.1a1.7 1.7 0 001.9.3H9a1.7 1.7 0 001-1.6V3a2 2 0 114 0v.1a1.7 1.7 0 001 1.6 1.7 1.7 0 001.9-.3l.1-.1a2 2 0 112.9 2.9l-.1.1a1.7 1.7 0 00-.3 1.9V9a1.7 1.7 0 001.6 1H21a2 2 0 110 4h-.1a1.7 1.7 0 00-1.6 1z"/></svg>
+        <span class="label-text">Settings</span>
+      </a>
+      <a href="login.html">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 21H5a2 2 0 01-2-2V5a2 2 0 012-2h4"/><path d="M16 17l5-5-5-5"/><path d="M21 12H9"/></svg>
+        <span class="label-text">Log out</span>
+      </a>
+    </aside>
+
+    <div class="dash-main">
+
+      <div class="dash-topbar">
+        <div class="dash-topbar-left">
+          <button class="sidebar-toggle" aria-label="Toggle sidebar">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+          </button>
+          <h1 data-dash-title>Overview</h1>
+        </div>
+        <a href="courses.html" class="btn btn-primary btn-sm">+ Enroll in a course</a>
+      </div>
+
+      <!-- ===== OVERVIEW SECTION ===== -->
+      <div data-dash-section="overview">
+
+        <div class="dash-stats" data-animate>
+          <div class="dash-stat-card"><div class="k">Courses in progress</div><div class="v">3</div><div class="delta">↑ 1 this month</div></div>
+          <div class="dash-stat-card"><div class="k">Certificates earned</div><div class="v">2</div><div class="delta">RPC · GIS Basics</div></div>
+          <div class="dash-stat-card"><div class="k">Saved products</div><div class="v">12</div><div class="delta">3 price drops</div></div>
+          <div class="dash-stat-card"><div class="k">Learning streak</div><div class="v">9 days</div><div class="delta">↑ personal best</div></div>
+        </div>
+
+        <div class="dash-panels">
+          <div class="panel" data-animate>
+            <div class="panel-head"><h3>Continue learning</h3><a href="courses.html">Browse all →</a></div>
+
+            <div class="progress-course">
+              <div class="pc-top"><span>Advanced Photogrammetry &amp; 3D Modeling</span><span>68%</span></div>
+              <div class="progress-bar"><div style="width:68%;"></div></div>
+            </div>
+            <div class="progress-course">
+              <div class="pc-top"><span>GIS for Drone Data</span><span>42%</span></div>
+              <div class="progress-bar"><div style="width:42%;"></div></div>
+            </div>
+            <div class="progress-course">
+              <div class="pc-top"><span>AI for Aerial Imagery</span><span>15%</span></div>
+              <div class="progress-bar"><div style="width:15%;"></div></div>
+            </div>
+          </div>
+
+          <div class="panel" data-animate>
+            <div class="panel-head"><h3>Recent activity</h3></div>
+            <div class="activity-item">
+              <span class="activity-dot"></span>
+              <div>Completed module "Ground Control Points"<span class="a-time">Today · 09:14</span></div>
+            </div>
+            <div class="activity-item">
+              <span class="activity-dot"></span>
+              <div>Saved product — Matrice 350 RTK<span class="a-time">Yesterday · 18:02</span></div>
+            </div>
+            <div class="activity-item">
+              <span class="activity-dot"></span>
+              <div>Earned certificate — GIS Basics<span class="a-time">3 days ago</span></div>
+            </div>
+            <div class="activity-item">
+              <span class="activity-dot"></span>
+              <div>Enrolled — AI for Aerial Imagery<span class="a-time">5 days ago</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ===== MY COURSES SECTION ===== -->
+      <div data-dash-section="courses" style="display:none;">
+        <div class="grid grid-3">
+          <div class="course-card">
+            <div class="course-thumb"><svg viewBox="0 0 24 24" fill="none" stroke="#FF7A1A" stroke-width="1.5"><path d="M3 12h4l3 8 4-16 3 8h4"/></svg></div>
+            <div class="course-body">
+              <div class="tag-row"><span class="tag accent">In progress</span></div>
+              <h3>Advanced Photogrammetry &amp; 3D Modeling</h3>
+              <div class="progress-bar"><div style="width:68%;"></div></div>
+              <div class="course-foot"><span style="font-family:var(--font-mono); font-size:12.5px; color:var(--text-faint);">68% COMPLETE</span><button class="btn btn-ghost btn-sm">Resume</button></div>
+            </div>
+          </div>
+          <div class="course-card">
+            <div class="course-thumb"><svg viewBox="0 0 24 24" fill="none" stroke="#33D6C0" stroke-width="1.5"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M4 10h16M10 4v16"/></svg></div>
+            <div class="course-body">
+              <div class="tag-row"><span class="tag teal">In progress</span></div>
+              <h3>GIS for Drone Data</h3>
+              <div class="progress-bar"><div style="width:42%;"></div></div>
+              <div class="course-foot"><span style="font-family:var(--font-mono); font-size:12.5px; color:var(--text-faint);">42% COMPLETE</span><button class="btn btn-ghost btn-sm">Resume</button></div>
+            </div>
+          </div>
+          <div class="course-card">
+            <div class="course-thumb"><svg viewBox="0 0 24 24" fill="none" stroke="#FF7A1A" stroke-width="1.5"><path d="M12 2a5 5 0 015 5c0 3-2 4-2 7h-6c0-3-2-4-2-7a5 5 0 015-5z"/><path d="M9 18h6M10 21h4"/></svg></div>
+            <div class="course-body">
+              <div class="tag-row"><span class="tag accent">Just started</span></div>
+              <h3>AI for Aerial Imagery</h3>
+              <div class="progress-bar"><div style="width:15%;"></div></div>
+              <div class="course-foot"><span style="font-family:var(--font-mono); font-size:12.5px; color:var(--text-faint);">15% COMPLETE</span><button class="btn btn-ghost btn-sm">Resume</button></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ===== SAVED PRODUCTS SECTION ===== -->
+      <div data-dash-section="saved" style="display:none;">
+        <div class="panel">
+          <table class="saved-table">
+            <thead>
+              <tr><th>Product</th><th>Category</th><th>Price</th><th>Status</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Matrice 350 RTK</td><td>Enterprise drone</td><td>₹4,85,000</td><td><span class="tag accent">Price drop</span></td></tr>
+              <tr><td>Pix4Dmapper License</td><td>Software</td><td>₹92,000 / yr</td><td><span class="tag">Watching</span></td></tr>
+              <tr><td>DJI Zenmuse L2</td><td>LiDAR sensor</td><td>₹6,20,000</td><td><span class="tag">Watching</span></td></tr>
+              <tr><td>QGIS Pro Support Plan</td><td>Software</td><td>₹18,000 / yr</td><td><span class="tag teal">In stock</span></td></tr>
+              <tr><td>RTK Base Station Kit</td><td>Accessory</td><td>₹1,10,000</td><td><span class="tag accent">Price drop</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- ===== CERTIFICATES SECTION ===== -->
+      <div data-dash-section="certificates" style="display:none;">
+        <div class="grid grid-3">
+          <div class="card">
+            <div class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="5"/><path d="M8.2 13.5L7 21l5-2.5 5 2.5-1.2-7.5"/></svg></div>
+            <h3>Remote Pilot Certificate</h3>
+            <p>Issued 12 Feb 2026 · DGCA aligned</p>
+            <a href="#" class="link-more">Download PDF →</a>
+          </div>
+          <div class="card">
+            <div class="icon-tile teal"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="5"/><path d="M8.2 13.5L7 21l5-2.5 5 2.5-1.2-7.5"/></svg></div>
+            <h3>GIS Basics</h3>
+            <p>Issued 30 Apr 2026 · DroneTV Academy</p>
+            <a href="#" class="link-more">Download PDF →</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- ===== SETTINGS SECTION ===== -->
+      <div data-dash-section="settings" style="display:none;">
+        <div class="panel" style="max-width:480px;">
+          <div class="field"><label for="set-name">Full name</label><input type="text" id="set-name" value="Aarav Rao"></div>
+          <div class="field"><label for="set-email">Email address</label><input type="email" id="set-email" value="aarav.rao@example.com"></div>
+          <div class="field"><label for="set-phone">Phone number</label><input type="tel" id="set-phone" value="+91 98200 00000"></div>
+          <button type="button" class="btn btn-primary">Save changes</button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</main>
+
+<script src="js/main.js"></script>
+</body>
+</html>
